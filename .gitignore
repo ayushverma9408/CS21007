@@ -1,0 +1,13 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+*.mat
+*.fig
+*.slxc
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
