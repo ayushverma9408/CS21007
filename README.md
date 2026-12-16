@@ -1,8 +1,10 @@
 # CS21007 — Data Communication Lab
 
-MATLAB scripts and lab exercises for CS21007.
+> MATLAB scripts and practical exercises for the CS21007 Data Communication course.
 
-## Repository structure
+The repository is arranged by lab sheet. Numbered scripts are retained as individual exercises, while `all.m` is kept as the combined Lab 1 script supplied with the coursework.
+
+## Repository layout
 
 ```text
 CS21007/
@@ -20,23 +22,31 @@ CS21007/
 
 ## Running the scripts
 
-1. Open MATLAB.
+1. Install MATLAB (or use a compatible GNU Octave setup where supported).
 2. Clone or download this repository.
-3. Set the repository folder as the Current Folder.
-4. Open and run an individual `.m` file.
+3. Open the repository folder in MATLAB.
+4. Run an individual script from the Current Folder or Command Window.
 
-You can also run a script from the MATLAB command window using its filename without the extension, for example:
+Example:
 
 ```matlab
 run('LAB 1/1.m')
 ```
 
+To run the combined script:
+
+```matlab
+run('LAB 1/all.m')
+```
+
 ## Repository conventions
 
-- Each numbered script represents a separate exercise.
-- `all.m` is retained as the combined script supplied with the lab.
-- Keep generated plots, exported figures and temporary MATLAB files out of version control unless they are required deliverables.
+- Keep each lab exercise in its own `.m` file.
+- Preserve the original numbering used in the lab sheet.
+- Keep `all.m` as the combined script; update it only when the combined version is meant to reflect the individual exercises.
+- Do not commit temporary files, autosaves or generated figures unless they are required deliverables.
 
-## Language / environment
+## Language and tools
 
-MATLAB
+- **Language:** MATLAB
+- **Environment:** MATLAB (GNU Octave may work for compatible scripts)
