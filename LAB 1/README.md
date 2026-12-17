@@ -78,9 +78,9 @@ xychart-beta
 ~~~mermaid
 xychart-beta
     title "Compressed pulse: x(2t)"
-    x-axis "Time" [-2, -1, 0, 1, 2]
+    x-axis "Time" [-1, -0.5, 0, 0.5, 1]
     y-axis "Amplitude" 0 --> 1
-    line [0, 0, 1, 0, 0]
+    line [0, 1, 1, 1, 0]
 ~~~
 
 ~~~mermaid
