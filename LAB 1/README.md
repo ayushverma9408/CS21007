@@ -18,6 +18,113 @@ This guide follows the six exercises in the supplied assignment sheet.
 | [6.m](6.m) | Advance and delay of a unit ramp |
 | [all.m](all.m) | Combined program |
 
+## Visual diagrams
+
+These diagrams show what each operation does to a signal before looking at the MATLAB code.
+
+### 1. Signal addition — combining components
+
+Each component is evaluated at the same time instants. Their amplitudes are added to produce the resultant signal.
+
+~~~mermaid
+flowchart TD
+    A["Constant component x₁(t) = 1"]
+    B["Cosine component x₂(t)"]
+    C["Cosine component x₃(t)"]
+    D["Cosine component x₄(t)"]
+    A --> S["Point-by-point addition"]
+    B --> S
+    C --> S
+    D --> S
+    S --> Y["Resultant signal x(t)"]
+~~~
+
+### 2. Amplitude scaling — same time axis, different height
+
+~~~mermaid
+flowchart LR
+    X["Original x(t)"] --> M["Multiply every amplitude by A"]
+    M --> Y["Output y(t) = A x(t)"]
+    Y --> G{"Value of A?"}
+    G -->|"A > 1"| P["Amplification — taller signal"]
+    G -->|"0 < A < 1"| Q["Attenuation — shorter signal"]
+~~~
+
+For this lab, amplification uses A = 3 and attenuation uses A = 0.5. The waveform's horizontal time scale is unchanged.
+
+### 3. Time scaling — change the width along the time axis
+
+For the rectangular pulse, the original is nonzero from -1 to 1. Compression makes it narrower; expansion makes it wider.
+
+~~~mermaid
+flowchart TD
+    X["Original pulse x(t), width = 2"]
+    X --> C["x(2t)"]
+    X --> E["x(0.5t)"]
+    C --> CN["Compression: width = 1"]
+    E --> EN["Expansion: width = 4"]
+~~~
+
+The pulse widths can also be compared numerically:
+
+~~~mermaid
+xychart-beta
+    title "Rectangular pulse: original x(t)"
+    x-axis "Time" [-2, -1, 0, 1, 2]
+    y-axis "Amplitude" 0 --> 1
+    line [0, 1, 1, 1, 0]
+~~~
+
+~~~mermaid
+xychart-beta
+    title "Compressed pulse: x(2t)"
+    x-axis "Time" [-2, -1, 0, 1, 2]
+    y-axis "Amplitude" 0 --> 1
+    line [0, 0, 1, 0, 0]
+~~~
+
+~~~mermaid
+xychart-beta
+    title "Expanded pulse: x(0.5t)"
+    x-axis "Time" [-2, -1, 0, 1, 2]
+    y-axis "Amplitude" 0 --> 1
+    line [1, 1, 1, 1, 1]
+~~~
+
+*The charts are schematic samples of the ideal rectangular pulse; the MATLAB plots use a finer time step.*
+
+### 4. Time reversal — mirror around the vertical axis
+
+~~~mermaid
+flowchart LR
+    A["Original x(t)"] --> R["Replace t with -t"]
+    R --> B["Reversed signal x(-t)"]
+    B --> C["Reflect the graph across the vertical axis"]
+~~~
+
+For the assigned signal x(t) = t², the function is even, so reflecting it produces the same curve:
+
+~~~mermaid
+xychart-beta
+    title "x(t) = t² and x(-t) = t²"
+    x-axis "Time" [-3, -2, -1, 0, 1, 2, 3]
+    y-axis "Amplitude" 0 --> 9
+    line [9, 4, 1, 0, 1, 4, 9]
+~~~
+
+### 5. Time shifting — move the signal left or right
+
+~~~mermaid
+flowchart TD
+    X["Original unit ramp r(t), starts at t = 0"]
+    X --> D["r(t - 2)"]
+    X --> A["r(t + 2)"]
+    D --> DR["Delay by 2: shift right, starts at t = 2"]
+    A --> AR["Advance by 2: shift left, starts at t = -2"]
+~~~
+
+**Quick visual memory rule:** amplitude scaling changes vertical height; time scaling changes horizontal width; time reversal mirrors left and right; delay moves right; advance moves left.
+
 ## 1. Addition
 
 Given:
