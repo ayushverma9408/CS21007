@@ -10,25 +10,38 @@ CS21007/
 │   ├── 1.m ... 6.m
 │   ├── all.m
 │   └── README.md
+├── LAB 2/
+│   ├── Assignment 1.m
+│   ├── Assignment 2.m
+│   ├── all.m
+│   └── README.md
+├── LAB 3/
+│   ├── Assignment 3.m
+│   ├── Assignment 4.m
+│   ├── all.m
+│   └── README.md
 ├── .gitignore
 └── README.md
 ~~~
 
 ## Labs
 
-| Lab | Topic | Coverage |
+| Lab | Topic | Assignments |
 |---|---|---|
-| [Lab 1](LAB%201/README.md) | Operations on Signals | Addition, amplification, attenuation, time scaling, time reversal and time shifting |
+| [Lab 1](LAB%201/README.md) | Operations on Signals | Signal addition, amplitude scaling, time scaling, reversal and shifting |
+| [Lab 2](LAB%202/README.md) | Simulation of LTI Systems | Assignment 1: continuous-time LTI property checks; Assignment 2: discrete-time convolution |
+| [Lab 3](LAB%203/README.md) | LTI Convolution and Digital Filters | Assignment 3: impulse-based continuous convolution; Assignment 4: discrete-time filter difference equations |
 
-Each lab folder contains separate MATLAB programs and a guide with concepts, code logic, expected observations, common mistakes and viva questions.
+Each lab folder includes separate MATLAB scripts and a README with theory, equations, visual diagrams, code explanations, expected observations, common mistakes and viva questions.
 
 ## Running programs
 
-Open the repository directory in MATLAB.
+Run scripts from the repository root:
 
 ~~~matlab
-run('LAB 1/1.m')
-run('LAB 1/all.m')
+run('LAB 2/Assignment 1.m')
+run('LAB 2/all.m')
+run('LAB 3/all.m')
 ~~~
 
 ## Tools
@@ -39,8 +52,9 @@ run('LAB 1/all.m')
 
 ## Repository conventions
 
-- Preserve numbering and framing of the original lab sheets.
-- Keep individual programs separate for practice.
-- Retain a combined script when useful or supplied with the lab.
-- Explain concepts and MATLAB syntax in each lab README.
+- Preserve numbering and framing of the original assignment sheets.
+- Keep each assignment in a separate MATLAB file.
+- Include a combined all.m runner for each lab.
+- Document assumptions whenever the supplied sheet omits required numerical/system details.
+- Include diagrams, plots, code explanations and viva preparation in each lab README.
 - Avoid committing autosaves, temporary files and generated figures unless required.
