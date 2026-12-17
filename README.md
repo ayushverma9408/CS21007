@@ -1,52 +1,46 @@
-# CS21007 — Data Communication Lab
+# CS21007 — Introduction to Data Communication
 
-> MATLAB scripts and practical exercises for the CS21007 Data Communication course.
+MATLAB laboratory assignments and practice programs for CS21007.
 
-The repository is arranged by lab sheet. Numbered scripts are retained as individual exercises, while `all.m` is kept as the combined Lab 1 script supplied with the coursework.
+## Repository structure
 
-## Repository layout
-
-```text
+~~~text
 CS21007/
 ├── LAB 1/
-│   ├── 1.m
-│   ├── 2.m
-│   ├── 3.m
-│   ├── 4.m
-│   ├── 5.m
-│   ├── 6.m
-│   └── all.m
+│   ├── 1.m ... 6.m
+│   ├── all.m
+│   └── README.md
 ├── .gitignore
 └── README.md
-```
+~~~
 
-## Running the scripts
+## Labs
 
-1. Install MATLAB (or use a compatible GNU Octave setup where supported).
-2. Clone or download this repository.
-3. Open the repository folder in MATLAB.
-4. Run an individual script from the Current Folder or Command Window.
+| Lab | Topic | Coverage |
+|---|---|---|
+| [Lab 1](LAB%201/README.md) | Operations on Signals | Addition, amplification, attenuation, time scaling, time reversal and time shifting |
 
-Example:
+Each lab folder contains separate MATLAB programs and a guide with concepts, code logic, expected observations, common mistakes and viva questions.
 
-```matlab
+## Running programs
+
+Open the repository directory in MATLAB.
+
+~~~matlab
 run('LAB 1/1.m')
-```
-
-To run the combined script:
-
-```matlab
 run('LAB 1/all.m')
-```
+~~~
+
+## Tools
+
+- Language: MATLAB
+- Recommended environment: MATLAB
+- GNU Octave may run many scripts, but compatibility is not guaranteed for every future lab.
 
 ## Repository conventions
 
-- Keep each lab exercise in its own `.m` file.
-- Preserve the original numbering used in the lab sheet.
-- Keep `all.m` as the combined script; update it only when the combined version is meant to reflect the individual exercises.
-- Do not commit temporary files, autosaves or generated figures unless they are required deliverables.
-
-## Language and tools
-
-- **Language:** MATLAB
-- **Environment:** MATLAB (GNU Octave may work for compatible scripts)
+- Preserve numbering and framing of the original lab sheets.
+- Keep individual programs separate for practice.
+- Retain a combined script when useful or supplied with the lab.
+- Explain concepts and MATLAB syntax in each lab README.
+- Avoid committing autosaves, temporary files and generated figures unless required.
