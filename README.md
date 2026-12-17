@@ -1,75 +1,100 @@
-# CS21007 — Introduction to Data Communication
+# CS21007 — Introduction to Data Communication Laboratory
 
-MATLAB laboratory assignments and practice programs for CS21007.
+<p align="center">
+  <strong>National Institute of Technology Silchar</strong><br>
+  B.Tech. Computer Science and Engineering · Course repository
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Course-CS21007-blue?style=for-the-badge" alt="Course code">
+  <img src="https://img.shields.io/badge/Repository-Laboratory%20Work-informational?style=for-the-badge" alt="Laboratory repository">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge" alt="In progress">
+</p>
+
+## About
+
+This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Introduction to Data Communication Laboratory (CS21007)**.
+
+**Repository focus:** Signal operations, LTI systems, convolution, digital filters, Fourier analysis, text-to-signal conversion, analog modulation, and digital line coding.
+
+**Primary tools/language:** MATLAB
+
+**L–T–P–C:** Not stated in this README
+
+## Topics covered
+
+- Operations on signals: addition, amplitude scaling, time scaling, reversal and shifting
+- LTI system properties and discrete-time convolution
+- Continuous-time convolution and digital filter difference equations
+- Fourier series and Fourier transform
+- Text-to-signal conversion and digital signal representation
+- Amplitude, frequency and phase modulation
+- Digital line coding schemes
 
 ## Repository structure
 
-~~~text
+The repository is organized according to its existing lab folders and practical groupings.
+
+```text
 CS21007/
-├── LAB 1/
-│   ├── 1.m ... 6.m
+├── LAB 1/ ... LAB 5/
+│   ├── MATLAB assignment scripts (.m)
 │   ├── all.m
-│   └── README.md
-├── LAB 2/
-│   ├── Assignment 1.m
-│   ├── Assignment 2.m
-│   ├── all.m
-│   └── README.md
-├── LAB 3/
-│   ├── Assignment 3.m
-│   ├── Assignment 4.m
-│   ├── all.m
-│   └── README.md
-├── LAB 4/
-│   ├── Assignment 1.m
-│   ├── Assignment 2.m
-│   ├── all.m
-│   └── README.md
-├── LAB 5/
-│   ├── Problem 1 - Text to Signals.m
-│   ├── Problem 2 - Analog Modulation.m
-│   ├── Problem 3 - Line Coding.m
-│   ├── all.m
+│   ├── images/
 │   └── README.md
 ├── .gitignore
 └── README.md
-~~~
+```
 
-## Labs
+## Lab index
 
-| Lab | Topic | Assignments |
-|---|---|---|
-| [Lab 1](LAB%201/README.md) | Operations on Signals | Signal addition, amplitude scaling, time scaling, reversal and shifting |
-| [Lab 2](LAB%202/README.md) | Simulation of LTI Systems | Assignment 1: continuous-time LTI property checks; Assignment 2: discrete-time convolution |
-| [Lab 3](LAB%203/README.md) | LTI Convolution and Digital Filters | Assignment 3: impulse-based continuous convolution; Assignment 4: discrete-time filter difference equations |
-| [Lab 4](LAB%204/README.md) | Fourier Series and Fourier Transform | Assignment 1: rectangular-pulse Fourier series; Assignment 2: exponential Fourier transform |
-| [Lab 5](LAB%205/README.md) | Text Signals, Analog Modulation and Line Coding | Text-to-signal conversion; AM/FM/PM; seven digital line-coding schemes |
+| [Lab 1](LAB%201/README.md) | Operations on Signals | Signal addition, amplification, attenuation, time scaling, reversal and shifting |
+| [Lab 2](LAB%202/README.md) | Simulation of LTI Systems | LTI property checks and discrete-time convolution |
+| [Lab 3](LAB%203/README.md) | LTI Convolution and Digital Filters | Continuous-time convolution and digital filter difference equations |
+| [Lab 4](LAB%204/README.md) | Fourier Series and Fourier Transform | Rectangular-pulse Fourier series and exponential Fourier transform |
+| [Lab 5](LAB%205/README.md) | Text Signals, Analog Modulation and Line Coding | Text-to-signal conversion, AM/FM/PM and digital line coding |
 
-Each lab folder includes separate MATLAB scripts and a README with theory, equations, visual diagrams, code explanations, expected observations, common mistakes and viva questions.
+## What each lab folder contains
 
-## Running programs
+Where relevant to the experiment, lab documentation includes:
 
-Run scripts from the repository root:
+- Original problem statement and question numbering.
+- Complete, readable, and runnable source files.
+- Step-by-step explanation of the approach and important concepts.
+- Sample input/output, observations, or screenshots of results.
+- Diagrams, plots, or visualizations where they improve understanding.
+- Time and space complexity for algorithmic programs.
+- Common mistakes, edge cases, and viva questions with answers.
 
-~~~matlab
-run('LAB 2/Assignment 1.m')
+## Setup and running programs
+
+```matlab
+run('LAB 1/all.m')
 run('LAB 2/all.m')
 run('LAB 3/all.m')
 run('LAB 4/all.m')
 run('LAB 5/all.m')
-~~~
-
-## Tools
-
-- Language: MATLAB
-- Recommended environment: MATLAB
-- GNU Octave may run many scripts, but compatibility is not guaranteed for every future lab.
+```
 
 ## Repository conventions
 
-- Preserve numbering and framing of the original assignment sheets.
-- Keep each assignment in a separate MATLAB file.
-- Include a combined all.m runner for each lab.
-- Document assumptions whenever the supplied sheet omits required numerical/system details.
-- Include diagrams, plots, code explanations and viva preparation in each lab README.
-- Avoid committing autosaves, temporary files and generated figures unless required.
+- MATLAB is the primary language used in this repository.
+- Each lab keeps individual assignment scripts and a combined `all.m` runner where available.
+- Waveform figures are embedded in the lab READMEs so results can be inspected on GitHub without running MATLAB.
+- GNU Octave may execute many scripts, but compatibility is not guaranteed for every MATLAB feature.
+
+- Preserve original assignment numbering and wording wherever possible.
+- Keep each question or experiment in a separate file when practical.
+- Document assumptions whenever an assignment sheet leaves implementation details unspecified.
+- Do not mark an experiment complete until its source, explanation, and result have been checked.
+
+## Author
+
+**Ayush Verma**  
+B.Tech. Computer Science and Engineering · NIT Silchar
+
+---
+
+<p align="center">
+  <sub>CS21007 · Laboratory coursework · NIT Silchar</sub>
+</p>
