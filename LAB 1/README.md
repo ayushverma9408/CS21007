@@ -4,6 +4,13 @@
 **Assignment date:** 18-08-2026  
 **Language:** MATLAB
 
+## Actual waveform results
+
+These vector waveform plots are embedded directly in this README, so visitors can inspect the experiment results on GitHub without running MATLAB. The plots follow the equations and parameter choices documented in the corresponding scripts.
+
+![Lab 1 waveform results](images/lab-1-waveforms.svg)
+
+
 This guide follows the six exercises in the supplied assignment sheet.
 
 ## Exercise index

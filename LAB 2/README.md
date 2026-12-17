@@ -4,6 +4,13 @@
 **Assignments:** 1 and 2  
 **Language:** MATLAB
 
+## Actual waveform results
+
+These vector waveform plots are embedded directly in this README, so visitors can inspect the experiment results on GitHub without running MATLAB. The plots follow the equations and parameter choices documented in the corresponding scripts.
+
+![Lab 2 waveform results](images/lab-2-waveforms.svg)
+
+
 > **Documented assumption for Assignment 1:** The supplied sheet asks for low/high-frequency cosine inputs and LTI checks, but it does not specify the system equation or exact frequencies. To make the program executable, this solution chooses \(x_1(t)=\cos(2\pi t)\), \(x_2(t)=\cos(10\pi t)\), and \(h(t)=e^{-2t}u(t)\). These are illustrative values, not values stated in the sheet. Replace them if your instructor provides a particular system.
 
 ## Files
