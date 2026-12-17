@@ -1,8 +1,8 @@
-# CS21007 — Introduction to Data Communication Laboratory
+# CS21007 — Introduction to Data Communication
 
 <p align="center">
   <strong>National Institute of Technology Silchar</strong><br>
-  B.Tech. Computer Science and Engineering · Course repository
+  B.Tech. Computer Science and Engineering · Third Semester · Professional Core
 </p>
 
 <p align="center">
@@ -13,13 +13,25 @@
 
 ## About
 
-This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Introduction to Data Communication Laboratory (CS21007)**.
+This repository contains practical assignments, MATLAB implementations, explanations, and experiment results supporting **Introduction to Data Communication (CS21007)**.
 
-**Repository focus:** Signal operations, LTI systems, convolution, digital filters, Fourier analysis, text-to-signal conversion, analog modulation, and digital line coding.
+**L–T–P–C:** `2-0-2-3`  
+**Prerequisite:** Not specified in the published syllabus excerpt  
+**Primary practical tool:** MATLAB
 
-**Primary tools/language:** MATLAB
+## Official syllabus (NIT Silchar)
 
-**L–T–P–C:** Not stated in this README
+**Unit I — Data Communications, Networks and Signals:** Data communications, networks and the Internet; protocols and standards; OSI and TCP/IP models; addressing; analog and digital data/signals; signal classification.
+
+**Unit II — Systems and LTI Analysis:** Linear and baseband systems; time-varying and time-invariant systems; LTI and linear time-varying systems; system properties; convolution representation of LTI systems; frequency components; Fourier transform as the limiting form of Fourier series; transform properties; responses to sinusoidal, periodic and aperiodic inputs.
+
+**Unit III — Sampling and Transmission:** Sampling; modulation and demodulation; simultaneous signal transmission; analog and digital data transmission; transmission impairments; channel capacity.
+
+**Unit IV — Media, Encoding and Networks:** Transmission media; signal encoding; bandwidth utilization through multiplexing and spreading; switching; telephone and cable networks for data transmission.
+
+## Practical repository coverage
+
+The MATLAB lab index below documents the experiments and scripts currently maintained here. It supplements the official course syllabus; practical assignment sheets determine exact lab requirements.
 
 ## Topics covered
 
